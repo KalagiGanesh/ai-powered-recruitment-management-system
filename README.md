@@ -109,11 +109,6 @@ n8n start
 | Recruiter | hassan@recroot.com | hassan123 |
 | Candidate | Register via signup page | — |
 
-## Team
-
-- Ahmed Raza — 24K-1010
-- Simal Hassan — 24K-0688
-- Laiba Jamil — 24K-0812
 
 FAST NUCES — Spring 2026  
 Database Systems + Artificial Intelligence
